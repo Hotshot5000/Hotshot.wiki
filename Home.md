@@ -1,1 +1,2 @@
-Welcome to the Hotshot wiki!
+Hotshot is a 3D space shooter. The player controls the ship from the cockpit or from a third person behind the ship view. It features both singleplayer and multiplayer game modes.
+The main objective of the game is to create large scale space battles with lots of explosions going on and projectiles flying everywhere. The game is divided in missions and each mission has different objectives that the player must complete in order to advance. 
